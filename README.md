@@ -2,12 +2,6 @@
 
 Forecasting electric vehicle charging demand 24 hours ahead for each urban zone in Shenzhen, with 80% prediction intervals that remain honest during Chinese New Year and rainy weather. The project also covers zones unseen during training and the cost of quantile-based allocation.
 
-- **Course:** ADY201m, FPT University Ho Chi Minh City, Fall 2026 semester (On-going Assessment 2)
-- **Target conference:** ICIDST 2026 (Istanbul, 25-26 November 2026), Springer LNNS
-- **Research track / SDG:** Trustworthy AI; SDG 11 Sustainable Cities and Communities
-- **Mentor:** Thu Le (thulvm@fpt.edu.vn)
-- **Team:** Student A: `...........` | Student B: `...........`
-
 ---
 
 ## 1. Overview
